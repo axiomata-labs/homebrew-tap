@@ -4,7 +4,7 @@
 class GlutWindow < Formula
   desc "Desktop window of Glut, the coding agent with an OS sandbox"
   homepage "https://glut-ai.com"
-  version "0.6.0"
+  version "0.6.1"
   # The OFL is that of the fonts inside, Inter and JetBrains Mono.
   license all_of: ["OFL-1.1", { any_of: ["MIT", "Apache-2.0"] }]
 
@@ -13,23 +13,23 @@ class GlutWindow < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/axiomata-labs/glut/releases/download/v0.6.0/glut-window-aarch64-apple-darwin.tar.gz"
-      sha256 "ce3057b8bd27b3bc1096893b8582778897a57188a4bf5fd9d70bdbccfaa7e25e"
+      url "https://github.com/axiomata-labs/glut/releases/download/v0.6.1/glut-window-aarch64-apple-darwin.tar.gz"
+      sha256 "1b2913a31bd2162938125c7d731d2fa597198cf18b6570e20a4489b877af8ee6"
     end
     on_intel do
-      url "https://github.com/axiomata-labs/glut/releases/download/v0.6.0/glut-window-x86_64-apple-darwin.tar.gz"
-      sha256 "cb6a495c7d1cd9cde11b7ad6ce41cae6505a48b4adc1359bc8de68344ee4ef11"
+      url "https://github.com/axiomata-labs/glut/releases/download/v0.6.1/glut-window-x86_64-apple-darwin.tar.gz"
+      sha256 "0d0dcde8a2a34b620c16765e9667804b90b12f5ff3ab7a1e92ac2474f25d1364"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/axiomata-labs/glut/releases/download/v0.6.0/glut-window-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a04e859d0c9ce34b346aa8ac1fa3f3c19d3d6ee06790c55ecf8d1b885582aa79"
+      url "https://github.com/axiomata-labs/glut/releases/download/v0.6.1/glut-window-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "30821264b705ca2d876469609dd8c4befdb0b785a734ed0de22cf12798b64f00"
     end
     on_intel do
-      url "https://github.com/axiomata-labs/glut/releases/download/v0.6.0/glut-window-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7516fdee3d297650fd7b0dcaff92012883bdc77335688a82a90f58d3cb6069c2"
+      url "https://github.com/axiomata-labs/glut/releases/download/v0.6.1/glut-window-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7d8e51f516e1e4d2421cdfcbb6123276c41ea56ac35d17eb36be42d76aba9887"
     end
   end
 
