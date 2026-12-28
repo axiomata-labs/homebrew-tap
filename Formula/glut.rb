@@ -4,17 +4,17 @@
 class Glut < Formula
   desc "Coding agent for the terminal that runs every command in an OS sandbox"
   homepage "https://glut-ai.com"
-  version "0.5.0"
+  version "0.6.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/axiomata-labs/glut/releases/download/v0.5.0/glut-aarch64-apple-darwin.tar.gz"
-      sha256 "a6e6242a2b6a02b4d6e79e2243c10692b5d0de67a5c248c0eaffb690b8a7586d"
+      url "https://github.com/axiomata-labs/glut/releases/download/v0.6.0/glut-aarch64-apple-darwin.tar.gz"
+      sha256 "b96841b800be4945d9ec92d8a217cdfc71d735b2b75647791b3e335d2a272c18"
     end
     on_intel do
-      url "https://github.com/axiomata-labs/glut/releases/download/v0.5.0/glut-x86_64-apple-darwin.tar.gz"
-      sha256 "bce72da4dfd293db4c5127ece71875ba01a61ceb8cd29e29a758fe270a408eef"
+      url "https://github.com/axiomata-labs/glut/releases/download/v0.6.0/glut-x86_64-apple-darwin.tar.gz"
+      sha256 "df1747fb4aa641c03de36292918058779db5e1ed9a80df106255f037b58a73eb"
     end
   end
 
@@ -23,12 +23,12 @@ class Glut < Formula
     depends_on "bubblewrap"
 
     on_arm do
-      url "https://github.com/axiomata-labs/glut/releases/download/v0.5.0/glut-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f4c5fac706b85f90f956422bff60c0123972d29fec6e29104f81c7baf88202a2"
+      url "https://github.com/axiomata-labs/glut/releases/download/v0.6.0/glut-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "ca95cfebd8006a857eea243ad4f18c4fc0f8bf98c64819f987a2425b6c7ffe7f"
     end
     on_intel do
-      url "https://github.com/axiomata-labs/glut/releases/download/v0.5.0/glut-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "eed7568424378bf7ed9bcf7fc642c142c1bb12801f61542333935c835252a624"
+      url "https://github.com/axiomata-labs/glut/releases/download/v0.6.0/glut-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "76414fa4a4aae993d087b03ec7c43e702941b8a9836f049fcdfa09b4e56f0af9"
     end
   end
 
